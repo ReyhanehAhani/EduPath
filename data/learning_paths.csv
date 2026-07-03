@@ -1,0 +1,6 @@
+path_id,name,objective,platform,total_students,status,start_date,end_date,session_time,learning_mode
+LP001,Python Fundamentals,mastery,Coursera,1200,active,2026-01-15,2026-06-30,"morning, afternoon, evening","video, reading, interactive"
+LP002,Data Science Essentials,mastery,edX,850,active,2026-02-01,2026-07-15,"morning, afternoon, evening","video, reading, interactive"
+LP003,Digital Literacy Bootcamp,engagement,Khan Academy,2100,active,2026-01-01,2026-12-31,"morning, afternoon, evening","video, reading, interactive"
+LP004,Intro to Machine Learning,completion,Udacity,640,active,2026-03-01,2026-08-30,"morning, afternoon, evening","video, reading, interactive"
+LP005,Web Development Basics,completion,freeCodeCamp,1800,active,2026-01-10,2026-09-30,"morning, afternoon, evening","video, reading, interactive"

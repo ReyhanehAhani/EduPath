@@ -1,0 +1,26 @@
+lesson_id,path_id,title,description,lesson_format,duration_min,status,content_tone,visual_style
+L001,LP001,Variables & Data Types,"Learn Python variables, strings, integers, and basic operations.",video,15,active,conversational,diagram
+L002,LP001,Control Flow,"Master if/else statements, loops, and conditional logic.",interactive,15,active,practical,code-snippet
+L003,LP001,Functions & Modules,Write reusable functions and organize code into modules.,reading,25,active,informational,text-heavy
+L004,LP001,Lists & Dictionaries,Work with Python's core data structures effectively.,video,20,active,conversational,diagram
+L005,LP001,Error Handling,Debug code and handle exceptions gracefully.,interactive,20,active,practical,code-snippet
+L006,LP002,Statistics Review,"Refresh mean, median, standard deviation, and distributions.",video,20,active,informational,chart
+L007,LP002,Pandas Basics,"Load, filter, and transform data with pandas DataFrames.",interactive,15,active,practical,code-snippet
+L008,LP002,Data Visualization,Create charts with matplotlib and seaborn.,video,45,active,conversational,diagram
+L009,LP002,Feature Engineering,Prepare raw data for machine learning models.,reading,15,active,technical,text-heavy
+L010,LP002,Model Evaluation,Measure model performance with cross-validation.,interactive,45,active,practical,chart
+L011,LP003,Computer Basics,"Understand hardware, software, and operating systems.",video,30,active,conversational,diagram
+L012,LP003,Internet Safety,Protect yourself online with passwords and privacy settings.,reading,15,active,informational,text-heavy
+L013,LP003,Email & Communication,Write professional emails and use collaboration tools.,interactive,15,active,practical,screenshot
+L014,LP003,Cloud Storage,Store and share files using Google Drive and Dropbox.,video,15,active,conversational,diagram
+L015,LP003,Digital Citizenship,Navigate social media responsibly and ethically.,reading,20,active,emotional,infographic
+L016,LP004,What is ML?,Introduction to machine learning concepts and applications.,video,20,active,conversational,diagram
+L017,LP004,Linear Regression,Build your first predictive model with scikit-learn.,interactive,45,active,practical,chart
+L018,LP004,Classification,Train classifiers and evaluate accuracy metrics.,video,45,active,technical,diagram
+L019,LP004,Neural Networks Intro,"Understand neurons, layers, and backpropagation basics.",reading,15,active,technical,text-heavy
+L020,LP004,Model Deployment,Deploy ML models to production environments.,interactive,45,active,practical,code-snippet
+L021,LP005,HTML Structure,Build web pages with semantic HTML5 elements.,video,20,active,conversational,screenshot
+L022,LP005,CSS Styling,"Style layouts with flexbox, grid, and responsive design.",interactive,45,active,practical,code-snippet
+L023,LP005,JavaScript Basics,"Add interactivity with variables, functions, and DOM.",video,30,active,practical,code-snippet
+L024,LP005,API Integration,Fetch data from REST APIs using fetch and async/await.,reading,20,active,technical,text-heavy
+L025,LP005,Deploy Your Site,Publish websites with GitHub Pages and Netlify.,interactive,30,active,conversational,screenshot
