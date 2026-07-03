@@ -473,21 +473,6 @@ flowchart LR
 
 ---
 
-## 📋 Kaggle Submission
-
-| Item | Status |
-|------|--------|
-| GitHub repo (public) | ✅ [ReyhanehAhani/EduPath](https://github.com/ReyhanehAhani/EduPath) |
-| Track: Agents for Good | ✅ Education / learning optimization |
-| Multi-agent ADK | ✅ 3 agents |
-| MCP server | ✅ 6 tools |
-| Agent skill | ✅ `optimize_learning_path()` |
-| Guardrails | ✅ Active-lessons gate + rate limiting |
-| Demo video | ⬜ Record 2–3 min walkthrough |
-| Kaggle submission | ⬜ Submit before **July 6, 2026 11:59 PM PT** |
-
----
-
 ## 👤 Author
 
 **Reyhaneh Ahani**
